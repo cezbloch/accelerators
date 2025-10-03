@@ -1,5 +1,5 @@
 {
-  "name": "NVIDIA CUDA Dev Container 2",
+  "name": "NVIDIA CUDA Dev Container",
   "build": {
     "dockerfile": "Dockerfile",
     "context": "."
