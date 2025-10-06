@@ -1,4 +1,6 @@
-__kernel void reduce(const __global int *in_buf, __local int *temp, __global int *result)
+__kernel void reduce(const __global int *in_buf,
+                           __local int *temp,
+                           __global int *result)
 {
     const uint gid = 2 * get_global_id(0);
     const uint group_id = get_group_id(0);
